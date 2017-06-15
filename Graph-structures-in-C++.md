@@ -6,9 +6,9 @@ Here's an example of a basic graph:
 
 [[https://github.com/pdx-cs-tutors/tutor-notes/blob/master/images/graphs/basic-graph.png|alt=graph]]
 
-The red circles are the items in the graph, known as *vertices*. Each *vertex* has some data - in this case, just a name.
+The red circles are the items in the graph, known as **vertices**. Each **vertex** has some data - in this case, just a name.
 
-The vertices are interconnected by blue *edges*. You'll notice that these edges have arrows on the ends. This means we're looking at a _directed_ graph - that is, a graph where the connections may go one way or both ways. For example, the edge between `alice` and `bob` goes both ways, so starting from `alice` or `bob`, we can always traverse to the other vertex across the connection. But The edge between `alice` and `eve` goes only one way - if we started at the `alice` vertex, we'd be able to traverse to `eve`, but we cannot traverse directly from `eve` to `alice`.
+The vertices are interconnected by blue **edges**. You'll notice that these edges have arrows on the ends. This means we're looking at a _directed_ graph - that is, a graph where the connections may go one way or both ways. For example, the edge between `alice` and `bob` goes both ways, so starting from `alice` or `bob`, we can always traverse to the other vertex across the connection. But The edge between `alice` and `eve` goes only one way - if we started at the `alice` vertex, we'd be able to traverse to `eve`, but we cannot traverse directly from `eve` to `alice`.
 
 So how do we implement this structure in code?
 
@@ -35,20 +35,20 @@ Here's what our header file might contain:
 
 ```cpp
 struct vertex {
-	  char* name;
-		struct edge_node* head;
+    char* name;
+    struct edge_node* head;
 };
 
 struct edge_node {
-		vertex* adjacent;
-		edge_node* next;
+    vertex* adjacent;
+    edge_node* next;
 };
 
 class graph {
-		public:
-				// ...
-		protected:
-				// Holds the array of vertices:
-				vertex* adjacency_list;
+    public:
+    // ...
+    protected:
+    // Holds the array of vertices:
+    vertex* adjacency_list;
 };
 ```
